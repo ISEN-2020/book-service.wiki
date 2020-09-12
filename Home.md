@@ -1,7 +1,7 @@
 Welcome to the book-service wiki!
 
 
-# Function :
+# Functions :
 
 **connect()**
 This function allows you to connect to the database. You have to update the following information in the connectionstring: username, password, servername, ip, port, nameofDatabase. 
@@ -20,4 +20,5 @@ Cette fonction permet de mettre a jour les informations au sujet d'un livre.
 This function allows you to delete a book from the database: library.
 The function takes in parameters : the title of the book and its author.
 
-
+# API :
+The api is created thanks to Express. It allows another team to interact with our functions through http commands.
